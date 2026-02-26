@@ -1,0 +1,65 @@
+<?xml version="1.0" ?>
+<record>
+  <header>
+    <identifier>oai:ScenarioMIP_S3:CMIP6.ScenarioMIP.CMCC.CMCC-ESM2.ssp370.r1i1p1f1.Amon.ccb.gn</identifier>
+    <datestamp>2025-11-17T11:24:30Z</datestamp>
+    <setSpec>dataset</setSpec>
+  </header>
+  <metadata>
+    <oaire:resource xmlns:oaire="http://namespace.openaire.eu/schema/oaire/" xmlns:datacite="http://datacite.org/schema/kernel-4" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://namespace.openaire.eu/schema/oaire/ https://www.openaire.eu/schema/repo-lit/4.0/openaire.xsd">
+      <datacite:identifier identifierType="URL">https://catalogue.eneslab.pilot.eosc-beyond.eu/collections/ScenarioMIP_S3/items/CMIP6.ScenarioMIP.CMCC.CMCC-ESM2.ssp370.r1i1p1f1.Amon.ccb.gn</datacite:identifier>
+      <datacite:title>CMIP6.ScenarioMIP.CMCC.CMCC-ESM2.ssp370.r1i1p1f1.Amon.ccb.gn</datacite:title>
+      <datacite:creators>
+        <datacite:creator>
+          <datacite:creatorName>T. Lovato</datacite:creatorName>
+          <datacite:affiliation>CMCC</datacite:affiliation>
+        </datacite:creator>
+      </datacite:creators>
+      <datacite:dates>
+        <datacite:date dateType="Issued">2021-01-29</datacite:date>
+      </datacite:dates>
+      <dc:publisher>CMCC</dc:publisher>
+      <datacite:contributor>CMCC</datacite:contributor>
+      <datacite:publicationYear>2021</datacite:publicationYear>
+      <dc:language>eng</dc:language>
+      <dc:description>update of RCP4.5 based on SSP2</dc:description>
+      <dc:description>CMCC-ESM2 output prepared for CMIP6</dc:description>
+      <datacite:subject>CMIP6</datacite:subject>
+      <datacite:subject>ScenarioMIP</datacite:subject>
+      <datacite:subject>CMCC</datacite:subject>
+      <datacite:subject>CMCC-ESM2</datacite:subject>
+      <datacite:subject>ssp245</datacite:subject>
+      <datacite:subject>r1i1p1f1</datacite:subject>
+      <datacite:subject>Amon</datacite:subject>
+      <datacite:subject>ccb</datacite:subject>
+      <datacite:subject>atmos</datacite:subject>
+      <datacite:alternateIdentifiers>
+        <datacite:alternateIdentifier alternateIdentifierType="URL">https://object-store.brno.openstack.cloud.e-infra.cz/swift/v1/KEY_db4f6691a81f49d0a8dda59b26259b5b/vo.enes.org-cmip6/CMIP6.ScenarioMIP.CMCC.CMCC-ESM2.ssp370.r1i1p1f1.Amon.ccb.gn/</datacite:alternateIdentifier>
+      </datacite:alternateIdentifiers>
+      <oaire:resourceType resourceTypeGeneral="dataset" uri="http://purl.org/coar/resource_type/c_ddb1">dataset</oaire:resourceType>
+      <oaire:licenseCondition uri="https://creativecommons.org/licenses/by-sa/4.0">Creative Commons Attribution-ShareAlike</oaire:licenseCondition>
+      <dc:format>application/vnd+zarr</dc:format>
+      <datacite:rights rightsURI="http://purl.org/coar/access_right/c_abf2">open access</datacite:rights>
+      <datacite:geoLocations>
+        <datacite:geoLocation>
+          <datacite:geoLocationBox>
+            <datacite:westBoundLongitude>-180</datacite:westBoundLongitude>
+            <datacite:eastBoundLongitude>180</datacite:eastBoundLongitude>
+            <datacite:southBoundLatitude>-90</datacite:southBoundLatitude>
+            <datacite:northBoundLatitude>90</datacite:northBoundLatitude>
+          </datacite:geoLocationBox>
+        </datacite:geoLocation>
+      </datacite:geoLocations>
+      <oaire:fundingReferences>
+        <oaire:fundingReference>
+          <oaire:funderName>European Commission</oaire:funderName>
+          <oaire:funderIdentifier funderIdentifierType="Crossref Funder ID">http://doi.org/10.13039/100018693</oaire:funderIdentifier>
+          <oaire:fundingStream>HORIZON EUROPE Framework Programme</oaire:fundingStream>
+          <oaire:awardNumber awardURI="https://cordis.europa.eu/project/id/101131875">101131875</oaire:awardNumber>
+          <oaire:awardTitle>EOSC Beyond: advancing innovation and collaboration for research</oaire:awardTitle>
+        </oaire:fundingReference>
+      </oaire:fundingReferences>
+      <oaire:version uri="http://purl.org/coar/version/c_970fb48d4fbd8a85">VoR</oaire:version>
+    </oaire:resource>
+  </metadata>
+</record>

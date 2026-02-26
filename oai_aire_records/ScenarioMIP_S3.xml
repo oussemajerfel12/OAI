@@ -1,0 +1,31 @@
+<?xml version="1.0" ?>
+<record>
+  <header>
+    <identifier>oai::ScenarioMIP_S3</identifier>
+    <datestamp>2025-11-17T11:24:31Z</datestamp>
+    <setSpec>dataset</setSpec>
+  </header>
+  <metadata>
+    <oaire:resource xmlns:oaire="http://namespace.openaire.eu/schema/oaire/" xmlns:datacite="http://datacite.org/schema/kernel-4" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://namespace.openaire.eu/schema/oaire/ https://www.openaire.eu/schema/repo-lit/4.0/openaire.xsd">
+      <datacite:identifier identifierType="Local">ScenarioMIP_S3</datacite:identifier>
+      <datacite:title>ScenarioMIP_S3</datacite:title>
+      <datacite:creators>
+        <datacite:creator>
+          <datacite:creatorName>Unknown</datacite:creatorName>
+        </datacite:creator>
+      </datacite:creators>
+      <dc:publisher>CMCC</dc:publisher>
+      <datacite:publicationYear>2020</datacite:publicationYear>
+      <dc:description>Zarr datasets for the specified ScenarioMIP, containing various geospatial and temporal data.</dc:description>
+      <datacite:subject>ZARR</datacite:subject>
+      <datacite:subject>climate data</datacite:subject>
+      <datacite:subject>spatial</datacite:subject>
+      <datacite:subject>temporal</datacite:subject>
+      <datacite:subject>geospatial analysis</datacite:subject>
+      <datacite:alternateIdentifiers>
+        <datacite:alternateIdentifier alternateIdentifierType="URL">CMIP6.ScenarioMIP.CMCC.CMCC-ESM2.ssp245.r1i1p1f1.Amon.sci.gn</datacite:alternateIdentifier>
+      </datacite:alternateIdentifiers>
+      <oaire:resourceType resourceTypeGeneral="Collection" uri="http://purl.org/coar/resource_type/c_ddb1">Data Collection</oaire:resourceType>
+    </oaire:resource>
+  </metadata>
+</record>
